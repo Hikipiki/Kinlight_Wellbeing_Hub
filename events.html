@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Upcoming wellbeing events | Kinlight Wellbeing Hub</title>
+  <meta name="description" content="See upcoming wellbeing events near you, including evening and weekend sessions. Filter by type or date and book a free place online without a phone call.">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="logo" href="index.html"><img src="images/kinlight-logo.png" alt="Kinlight Wellbeing Hub - Home" width="270" height="69" class="logo-img"></a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav"><span class="bars" aria-hidden="true"></span><span>Menu</span></button>
+      <nav id="mainNav" class="main-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="events.html" aria-current="page">Events</a></li>
+          <li><a href="booking.html">Book a place</a></li>
+          <li><a href="news.html">News and stories</a></li>
+          <li><a href="contact.html">Contact us</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="help-strip">
+      <div class="wrap">Need help now? <a href="contact.html#urgent">See urgent support options</a>. Text <strong>SHOUT to 85258</strong> (free, 24/7).</div>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="index.html">Home</a></li>
+          <li aria-current="page">Events</li>
+        </ol>
+      </nav>
+      <h1>Events</h1>
+      <p class="lead">What's happening soon. Work shifts? Tick "Evenings and weekends only".</p>
+      <img src="images/events.jpg" alt="A group of friends walking together down a quiet tree-lined road" width="1200" height="400" class="page-img">
+      <form class="filter" id="evFilter" onsubmit="return false">
+        <fieldset>
+          <legend>Show events for</legend>
+          <div class="chips">
+            <label class="chip"><input type="radio" name="evcat" value="All" checked><span>All</span></label>
+            <label class="chip"><input type="radio" name="evcat" value="Mind"><span>Mind</span></label>
+            <label class="chip"><input type="radio" name="evcat" value="Move"><span>Move</span></label>
+            <label class="chip"><input type="radio" name="evcat" value="Family"><span>Family</span></label>
+          </div>
+        </fieldset>
+        <label class="toggle"><input type="checkbox" id="late"> <span>Evenings and weekends only</span></label>
+        <div class="field">
+          <label for="from">Show events on</label>
+          <input id="from" type="date" min="2026-12-01" max="2027-12-31" aria-describedby="from-hint">
+          <p class="hint" id="from-hint">Pick a day to see only that day's events.</p>
+        </div>
+      </form>
+      <h2 class="results-h">Upcoming events</h2>
+      <p><button type="button" class="linkbtn" id="evClear">Clear filters</button></p>
+      <p id="evcount" class="count" role="status" aria-live="polite"></p>
+      <div class="grid" id="events">
+        <article class="card event ev-mind" data-cat="Mind" data-date="2026-12-16" data-late="1">
+          <div class="date-badge" aria-hidden="true"><span>Wed</span><strong>16</strong><span>Dec</span></div>
+          <div class="ev-body">
+            <p class="tag tag-mind">Mind</p>
+            <h3>Drop-in listening group</h3>
+            <p class="ev-meta"><time datetime="2026-12-16">Wed 16 Dec</time>, 7:00pm</p>
+            <p class="ev-place"><span aria-hidden="true">&#128205;</span> Kinlight Centre, 12 High Street</p>
+            <details class="expect">
+              <summary>What happens?</summary>
+              <p>A small circle of 6 to 8 people with a trained host. Tea first, then talk or just listen. About 90 minutes.</p>
+            </details>
+            <a class="btn btn-secondary" href="booking.html?service=Drop-in+listening+group&amp;date=2026-12-16">Book<span class="sr"> Drop-in listening group on 16 Dec</span></a>
+          </div>
+        </article>
+        <article class="card event ev-mind" data-cat="Mind" data-date="2026-12-17" data-late="1">
+          <div class="date-badge" aria-hidden="true"><span>Thu</span><strong>17</strong><span>Dec</span></div>
+          <div class="ev-body">
+            <p class="tag tag-mind">Mind</p>
+            <h3>Stress and sleep workshop</h3>
+            <p class="ev-meta"><time datetime="2026-12-17">Thu 17 Dec</time>, 6:00pm</p>
+            <p class="ev-place"><span aria-hidden="true">&#128205;</span> Library Meeting Room, 5 Market Street</p>
+            <details class="expect">
+              <summary>What happens?</summary>
+              <p>A one-hour talk with live captions and a written plan to take home. This session covers sleep after night shifts.</p>
+            </details>
+            <a class="btn btn-secondary" href="booking.html?service=Stress+and+sleep+workshop&amp;date=2026-12-17">Book<span class="sr"> Stress and sleep workshop on 17 Dec</span></a>
+          </div>
+        </article>
+        <article class="card event ev-move" data-cat="Move" data-date="2026-12-20" data-late="1">
+          <div class="date-badge" aria-hidden="true"><span>Sun</span><strong>20</strong><span>Dec</span></div>
+          <div class="ev-body">
+            <p class="tag tag-move">Move</p>
+            <h3>Walking group</h3>
+            <p class="ev-meta"><time datetime="2026-12-20">Sun 20 Dec</time>, 9:00am</p>
+            <p class="ev-place"><span aria-hidden="true">&#128205;</span> Priory Park gate, Priory Road entrance</p>
+            <details class="expect">
+              <summary>What happens?</summary>
+              <p>Meet at the park gate, walk an easy 45 minutes at the group's pace, then optional coffee at the cafe.</p>
+            </details>
+            <a class="btn btn-secondary" href="booking.html?service=Walking+group&amp;date=2026-12-20">Book<span class="sr"> Walking group on 20 Dec</span></a>
+          </div>
+        </article>
+        <article class="card event ev-move" data-cat="Move" data-date="2026-12-22" data-late="1">
+          <div class="date-badge" aria-hidden="true"><span>Tue</span><strong>22</strong><span>Dec</span></div>
+          <div class="ev-body">
+            <p class="tag tag-move">Move</p>
+            <h3>Five-a-side football</h3>
+            <p class="ev-meta"><time datetime="2026-12-22">Tue 22 Dec</time>, 8:00pm</p>
+            <p class="ev-place"><span aria-hidden="true">&#128205;</span> Community Pitch, 40 Station Road</p>
+            <details class="expect">
+              <summary>What happens?</summary>
+              <p>Warm-up, then short friendly games. Hand signals are used and all levels are welcome. Bring trainers.</p>
+            </details>
+            <a class="btn btn-secondary" href="booking.html?service=Five-a-side+football&amp;date=2026-12-22">Book<span class="sr"> Five-a-side football on 22 Dec</span></a>
+          </div>
+        </article>
+        <article class="card event ev-family" data-cat="Family" data-date="2027-01-08" data-late="0">
+          <div class="date-badge" aria-hidden="true"><span>Fri</span><strong>8</strong><span>Jan</span></div>
+          <div class="ev-body">
+            <p class="tag tag-family">Family</p>
+            <h3>Parent and baby morning</h3>
+            <p class="ev-meta"><time datetime="2027-01-08">Fri 8 Jan</time>, 10:00am</p>
+            <p class="ev-place"><span aria-hidden="true">&#128205;</span> Children's Centre, 8 Elm Grove</p>
+            <details class="expect">
+              <summary>What happens?</summary>
+              <p>Play mats, toys and coffee. A health visitor drops in for questions. Come and go as you like.</p>
+            </details>
+            <a class="btn btn-secondary" href="booking.html?service=Parent+and+baby+morning&amp;date=2027-01-08">Book<span class="sr"> Parent and baby morning on 8 Jan</span></a>
+          </div>
+        </article>
+        <article class="card event ev-family" data-cat="Family" data-date="2027-01-09" data-late="1">
+          <div class="date-badge" aria-hidden="true"><span>Sat</span><strong>9</strong><span>Jan</span></div>
+          <div class="ev-body">
+            <p class="tag tag-family">Family</p>
+            <h3>Carers coffee morning</h3>
+            <p class="ev-meta"><time datetime="2027-01-09">Sat 9 Jan</time>, 10:00am</p>
+            <p class="ev-place"><span aria-hidden="true">&#128205;</span> Kinlight Centre, 12 High Street</p>
+            <details class="expect">
+              <summary>What happens?</summary>
+              <p>Coffee, cake and a relaxed chat with other carers. A support worker shares one useful tip.</p>
+            </details>
+            <a class="btn btn-secondary" href="booking.html?service=Carers+coffee+morning&amp;date=2027-01-09">Book<span class="sr"> Carers coffee morning on 9 Jan</span></a>
+          </div>
+        </article>
+      </div>
+      <p id="evnone" class="notice" hidden>No events on that day for those choices. Try another date, or press Clear filters.</p>
+      <p id="evsoon" class="notice" hidden><strong>More events coming soon.</strong> We add new events every month. Check back later, or <a href="contact.html">send us a message</a> to hear about new events.</p>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <section class="foot-col" aria-labelledby="f-about">
+      <h2 id="f-about" class="foot-h">Kinlight Wellbeing Hub</h2>
+      <p>A free service from your local council.</p>
+      <p class="copy">&copy; 2026 Kinlight Wellbeing Hub</p>
+    </section>
+    <section class="foot-col" aria-labelledby="f-contact">
+      <h2 id="f-contact" class="foot-h">Contact us</h2>
+      <address>
+        <ul class="plain">
+          <li><a href="mailto:kinlightwellbeinghub@gmail.com">kinlightwellbeinghub@gmail.com</a></li>
+          <li><a href="sms:07700900123">Text: 07700 900123</a></li>
+          <li><a href="tel:01632960123">Call: 01632 960123</a></li>
+          <li><a href="contact.html">Message form</a></li>
+        </ul>
+      </address>
+    </section>
+    <nav class="foot-col" aria-labelledby="f-site">
+      <h2 id="f-site" class="foot-h">About this site</h2>
+      <ul class="plain">
+        <li><a href="accessibility.html">Accessibility statement</a></li>
+        <li><a href="privacy.html">Privacy notice</a></li>
+      </ul>
+    </nav>
+  </footer>
+</body>
+</html>

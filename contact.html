@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact us by text, email or phone | Kinlight Wellbeing Hub</title>
+  <meta name="description" content="Contact Kinlight Wellbeing Hub by text, email, form, phone or in person. You never have to call. Find urgent support options and answers to common questions.">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="logo" href="index.html"><img src="images/kinlight-logo.png" alt="Kinlight Wellbeing Hub - Home" width="270" height="69" class="logo-img"></a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav"><span class="bars" aria-hidden="true"></span><span>Menu</span></button>
+      <nav id="mainNav" class="main-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="booking.html">Book a place</a></li>
+          <li><a href="news.html">News and stories</a></li>
+          <li><a href="contact.html" aria-current="page">Contact us</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="help-strip">
+      <div class="wrap">Need help now? <a href="contact.html#urgent">See urgent support options</a>. Text <strong>SHOUT to 85258</strong> (free, 24/7).</div>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="index.html">Home</a></li>
+          <li aria-current="page">Contact us</li>
+        </ol>
+      </nav>
+      <h1>Contact us</h1>
+      <p class="lead">You never have to call, but you can if you prefer. Pick what suits you.</p>
+      <img src="images/contact.jpg" alt="A friendly helper smiling while she answers the phone at her desk" width="900" height="600" class="page-img page-img-small">
+      <ul class="need-grid">
+        <li><a href="sms:07700900123"><strong>Text us</strong><span>07700 900123. Replies within one working day.</span></a></li>
+        <li><a href="mailto:kinlightwellbeinghub@gmail.com"><strong>Email us</strong><span>kinlightwellbeinghub@gmail.com</span></a></li>
+        <li><a href="#message"><strong>Use the form</strong><span>Write your message below.</span></a></li>
+        <li><a href="tel:01632960123"><strong>Call or visit</strong><span>01632 960123, Mon to Fri 9am to 5pm. Or drop in at Kinlight Centre.</span></a></li>
+      </ul>
+      <section id="urgent" class="alertbox" aria-labelledby="urg">
+        <h2 id="urg">If you need help right now</h2>
+        <ul>
+          <li>Text <strong>SHOUT to 85258</strong>. Free, 24 hours, no call needed.</li>
+          <li>Use <strong>NHS 111 online</strong> for health advice.</li>
+          <li>In an emergency, text <strong>999</strong> if you have registered with emergency SMS, or ask someone to call for you.</li>
+        </ul>
+      </section>
+      <section id="message" class="narrow-form" aria-labelledby="mh">
+        <h2 id="mh">Send us a message</h2>
+        <form id="contactForm" novalidate>
+          <div class="alert" id="cErr" role="alert" tabindex="-1" hidden></div>
+          <div class="field">
+            <label for="cname">Your name</label>
+            <input id="cname" type="text" autocomplete="name" required aria-describedby="cname-err">
+            <p class="err" id="cname-err" hidden></p>
+          </div>
+          <div class="field">
+            <label for="cemail">Email address</label>
+            <input id="cemail" type="email" autocomplete="email" required aria-describedby="cemail-err">
+            <p class="err" id="cemail-err" hidden></p>
+          </div>
+          <div class="field">
+            <label for="cmsg">Your message</label>
+            <textarea id="cmsg" rows="5" required aria-describedby="cmsg-err"></textarea>
+            <p class="err" id="cmsg-err" hidden></p>
+          </div>
+          <p class="hint">We only use your details to reply to you. <a href="privacy.html">Read our privacy notice</a>.</p>
+          <button class="btn" type="submit">Send message</button>
+        </form>
+        <p id="cDone" class="notice ok" role="status" tabindex="-1" hidden>Thank you. We have your message and will reply by email within one working day.</p>
+      </section>
+      <section aria-labelledby="faq">
+        <h2 id="faq">Common questions</h2>
+        <div class="accordion">
+          <details>
+            <summary>Do I need to be referred by a doctor?</summary>
+            <p>No. All sessions are open. You can book yourself.</p>
+          </details>
+          <details>
+            <summary>Is there extra help at sessions?</summary>
+            <p>Yes. Each service card shows its access options, like words on screen or printed notes. Tell us what you need when you book.</p>
+          </details>
+          <details>
+            <summary>Does it cost anything?</summary>
+            <p>No. All sessions on this site are free.</p>
+          </details>
+          <details>
+            <summary>Can I come with a friend?</summary>
+            <p>Yes. You can book up to four places in one booking.</p>
+          </details>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <section class="foot-col" aria-labelledby="f-about">
+      <h2 id="f-about" class="foot-h">Kinlight Wellbeing Hub</h2>
+      <p>A free service from your local council.</p>
+      <p class="copy">&copy; 2026 Kinlight Wellbeing Hub</p>
+    </section>
+    <section class="foot-col" aria-labelledby="f-contact">
+      <h2 id="f-contact" class="foot-h">Contact us</h2>
+      <address>
+        <ul class="plain">
+          <li><a href="mailto:kinlightwellbeinghub@gmail.com">kinlightwellbeinghub@gmail.com</a></li>
+          <li><a href="sms:07700900123">Text: 07700 900123</a></li>
+          <li><a href="tel:01632960123">Call: 01632 960123</a></li>
+          <li><a href="contact.html">Message form</a></li>
+        </ul>
+      </address>
+    </section>
+    <nav class="foot-col" aria-labelledby="f-site">
+      <h2 id="f-site" class="foot-h">About this site</h2>
+      <ul class="plain">
+        <li><a href="accessibility.html">Accessibility statement</a></li>
+        <li><a href="privacy.html">Privacy notice</a></li>
+      </ul>
+    </nav>
+  </footer>
+</body>
+</html>

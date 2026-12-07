@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Find free support services | Kinlight Wellbeing Hub</title>
+  <meta name="description" content="Browse free mental health, physical activity and family support services near you. Filter by type, search by need and book online in three short steps.">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add("js")</script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="logo" href="index.html"><img src="images/kinlight-logo.png" alt="Kinlight Wellbeing Hub - Home" width="270" height="69" class="logo-img"></a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav"><span class="bars" aria-hidden="true"></span><span>Menu</span></button>
+      <nav id="mainNav" class="main-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html" aria-current="page">Services</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="booking.html">Book a place</a></li>
+          <li><a href="news.html">News and stories</a></li>
+          <li><a href="contact.html">Contact us</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="help-strip">
+      <div class="wrap">Need help now? <a href="contact.html#urgent">See urgent support options</a>. Text <strong>SHOUT to 85258</strong> (free, 24/7).</div>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="index.html">Home</a></li>
+          <li aria-current="page">Services</li>
+        </ol>
+      </nav>
+      <h1>Services</h1>
+      <p class="lead">Pick what you need. Everything here works without a phone call.</p>
+      <img src="images/services.jpg" alt="A small support group sitting in a circle, smiling and talking" width="1200" height="500" class="page-img">
+      <form class="filter" role="search" aria-label="Filter services" id="svcFilter" onsubmit="return false">
+        <div class="field">
+          <label for="q">Search services</label>
+          <input id="q" type="search" placeholder="For example: walking, sleep, parent" autocomplete="off" aria-describedby="q-err">
+          <div id="q-help" hidden>
+            <p class="err" id="q-err" aria-live="polite"></p>
+            <p class="hint">Try one of these:
+              <button type="button" class="linkbtn" data-q="walking">walking</button>
+              <button type="button" class="linkbtn" data-q="sleep">sleep</button>
+              <button type="button" class="linkbtn" data-q="parent">parent</button>
+              <button type="button" class="linkbtn" data-q="football">football</button>
+              <button type="button" class="linkbtn" data-q="carers">carers</button>
+            </p>
+          </div>
+        </div>
+        <fieldset>
+          <legend>Type of support</legend>
+          <div class="chips">
+            <label class="chip"><input type="radio" name="cat" value="All" checked><span>All</span></label>
+            <label class="chip"><input type="radio" name="cat" value="Mind"><span>Mind</span></label>
+            <label class="chip"><input type="radio" name="cat" value="Move"><span>Move</span></label>
+            <label class="chip"><input type="radio" name="cat" value="Family"><span>Family</span></label>
+          </div>
+        </fieldset>
+      </form>
+      <h2 class="results-h">Services</h2>
+      <p id="count" class="count" role="status" aria-live="polite"></p>
+      <div class="grid" id="cards">
+        <article class="card" data-cat="Mind" data-text="drop-in listening group talk, or just listen. no pressure. mind">
+          <p class="tag tag-mind"><img src="images/icon-mind.svg" alt="" width="22" height="22" class="tag-icon">Mind</p>
+          <h3>Drop-in listening group</h3>
+          <p>Talk, or just listen. No pressure.</p>
+          <ul class="facts">
+            <li><span class="k">When</span> Wednesdays 7pm and Saturdays 10am</li>
+            <li><span class="k">Where</span> Kinlight Centre, 12 High Street</li>
+            <li><span class="k">Access</span> You can write instead of talk</li>
+          </ul>
+          <a class="btn btn-secondary" href="booking.html?service=Drop-in+listening+group">Book a place<span class="sr"> for Drop-in listening group</span></a>
+        </article>
+        <article class="card" data-cat="Mind" data-text="counselling by message chat with a counsellor by text. reply within a day. mind">
+          <p class="tag tag-mind"><img src="images/icon-mind.svg" alt="" width="22" height="22" class="tag-icon">Mind</p>
+          <h3>Counselling by message</h3>
+          <p>Chat with a counsellor by text. Reply within a day.</p>
+          <ul class="facts">
+            <li><span class="k">When</span> Every day, online</li>
+            <li><span class="k">Where</span> Online</li>
+            <li><span class="k">Access</span> Text chat only, no calls</li>
+          </ul>
+          <a class="btn btn-secondary" href="booking.html?service=Counselling+by+message">Book a place<span class="sr"> for Counselling by message</span></a>
+        </article>
+        <article class="card" data-cat="Mind" data-text="stress and sleep workshop sleep better on shifts. four short sessions. mind">
+          <p class="tag tag-mind"><img src="images/icon-mind.svg" alt="" width="22" height="22" class="tag-icon">Mind</p>
+          <h3>Stress and sleep workshop</h3>
+          <p>Sleep better on shifts. Four short sessions.</p>
+          <ul class="facts">
+            <li><span class="k">When</span> Thursdays 6pm</li>
+            <li><span class="k">Where</span> Library Meeting Room, 5 Market Street</li>
+            <li><span class="k">Access</span> Words on screen and printed notes</li>
+          </ul>
+          <a class="btn btn-secondary" href="booking.html?service=Stress+and+sleep+workshop">Book a place<span class="sr"> for Stress and sleep workshop</span></a>
+        </article>
+        <article class="card" data-cat="Move" data-text="walking group easy 45-minute walk. a great way to meet people. move">
+          <p class="tag tag-move"><img src="images/icon-move.svg" alt="" width="22" height="22" class="tag-icon">Move</p>
+          <h3>Walking group</h3>
+          <p>Easy 45-minute walk. A great way to meet people.</p>
+          <ul class="facts">
+            <li><span class="k">When</span> Sundays 9am</li>
+            <li><span class="k">Where</span> Priory Park gate, Priory Road entrance</li>
+            <li><span class="k">Access</span> Outdoors and quiet</li>
+          </ul>
+          <a class="btn btn-secondary" href="booking.html?service=Walking+group">Book a place<span class="sr"> for Walking group</span></a>
+        </article>
+        <article class="card" data-cat="Move" data-text="gentle gym session friendly gym time. steps shown on cards. move">
+          <p class="tag tag-move"><img src="images/icon-move.svg" alt="" width="22" height="22" class="tag-icon">Move</p>
+          <h3>Gentle gym session</h3>
+          <p>Friendly gym time. Steps shown on cards.</p>
+          <ul class="facts">
+            <li><span class="k">When</span> Mondays and Fridays 2pm</li>
+            <li><span class="k">Where</span> Leisure Centre, 40 Station Road</li>
+            <li><span class="k">Access</span> Exercises written down for you</li>
+          </ul>
+          <a class="btn btn-secondary" href="booking.html?service=Gentle+gym+session">Book a place<span class="sr"> for Gentle gym session</span></a>
+        </article>
+        <article class="card" data-cat="Move" data-text="five-a-side football casual game for adults. hand signals used. move">
+          <p class="tag tag-move"><img src="images/icon-move.svg" alt="" width="22" height="22" class="tag-icon">Move</p>
+          <h3>Five-a-side football</h3>
+          <p>Casual game for adults. Hand signals used.</p>
+          <ul class="facts">
+            <li><span class="k">When</span> Tuesdays 8pm</li>
+            <li><span class="k">Where</span> Community Pitch, 40 Station Road</li>
+            <li><span class="k">Access</span> Hand signals, not just whistles</li>
+          </ul>
+          <a class="btn btn-secondary" href="booking.html?service=Five-a-side+football">Book a place<span class="sr"> for Five-a-side football</span></a>
+        </article>
+        <article class="card" data-cat="Family" data-text="parent and baby morning coffee, play and a chat for new parents. family">
+          <p class="tag tag-family"><img src="images/icon-family.svg" alt="" width="22" height="22" class="tag-icon">Family</p>
+          <h3>Parent and baby morning</h3>
+          <p>Coffee, play and a chat for new parents.</p>
+          <ul class="facts">
+            <li><span class="k">When</span> Fridays 10am</li>
+            <li><span class="k">Where</span> Children's Centre, 8 Elm Grove</li>
+            <li><span class="k">Access</span> No steps, easy with a pram or wheelchair</li>
+          </ul>
+          <a class="btn btn-secondary" href="booking.html?service=Parent+and+baby+morning">Book a place<span class="sr"> for Parent and baby morning</span></a>
+        </article>
+        <article class="card" data-cat="Family" data-text="family advice drop-in help with money, housing and school. family">
+          <p class="tag tag-family"><img src="images/icon-family.svg" alt="" width="22" height="22" class="tag-icon">Family</p>
+          <h3>Family advice drop-in</h3>
+          <p>Help with money, housing and school.</p>
+          <ul class="facts">
+            <li><span class="k">When</span> Tuesdays 1pm</li>
+            <li><span class="k">Where</span> Town Hall, 1 Market Street</li>
+            <li><span class="k">Access</span> You can email instead of visit</li>
+          </ul>
+          <a class="btn btn-secondary" href="booking.html?service=Family+advice+drop-in">Book a place<span class="sr"> for Family advice drop-in</span></a>
+        </article>
+        <article class="card" data-cat="Family" data-text="carers coffee morning meet other carers and take a break. family">
+          <p class="tag tag-family"><img src="images/icon-family.svg" alt="" width="22" height="22" class="tag-icon">Family</p>
+          <h3>Carers coffee morning</h3>
+          <p>Meet other carers and take a break.</p>
+          <ul class="facts">
+            <li><span class="k">When</span> 2nd Saturday of each month</li>
+            <li><span class="k">Where</span> Kinlight Centre, 12 High Street</li>
+            <li><span class="k">Access</span> No steps, easy with a wheelchair</li>
+          </ul>
+          <a class="btn btn-secondary" href="booking.html?service=Carers+coffee+morning">Book a place<span class="sr"> for Carers coffee morning</span></a>
+        </article>
+      </div>
+      <p id="none" class="notice" hidden>No services match that search. Try fewer words, or <a href="contact.html">send us a message</a> and we will help you find something.</p>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <section class="foot-col" aria-labelledby="f-about">
+      <h2 id="f-about" class="foot-h">Kinlight Wellbeing Hub</h2>
+      <p>A free service from your local council.</p>
+      <p class="copy">&copy; 2026 Kinlight Wellbeing Hub</p>
+    </section>
+    <section class="foot-col" aria-labelledby="f-contact">
+      <h2 id="f-contact" class="foot-h">Contact us</h2>
+      <address>
+        <ul class="plain">
+          <li><a href="mailto:kinlightwellbeinghub@gmail.com">kinlightwellbeinghub@gmail.com</a></li>
+          <li><a href="sms:07700900123">Text: 07700 900123</a></li>
+          <li><a href="tel:01632960123">Call: 01632 960123</a></li>
+          <li><a href="contact.html">Message form</a></li>
+        </ul>
+      </address>
+    </section>
+    <nav class="foot-col" aria-labelledby="f-site">
+      <h2 id="f-site" class="foot-h">About this site</h2>
+      <ul class="plain">
+        <li><a href="accessibility.html">Accessibility statement</a></li>
+        <li><a href="privacy.html">Privacy notice</a></li>
+      </ul>
+    </nav>
+  </footer>
+</body>
+</html>
