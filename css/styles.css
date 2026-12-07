@@ -74,9 +74,6 @@ a:hover {
   color: var(--muted);
   max-width: 60ch;
 }
-.small {
-  font-size: .95rem;
-}
 .sr {
   position: absolute;
   width: 1px;
@@ -257,11 +254,7 @@ main>.wrap>h1 {
   background: #fff;
   color: var(--brand);
 }
-.hero .btn-secondary {
-  background: transparent;
-  color: #fff;
-  border-color: #fff;
-}
+
 
 /* buttons */
 .btn {
@@ -794,12 +787,7 @@ details p {
   padding: 0;
 }
 
-/* steps on home */
-.steps {
-  display: grid;
-  gap: .75rem;
-  padding-left: 1.25rem;
-}
+
 .quote {
   background: #fff;
   border-left: 6px solid var(--move);
@@ -898,10 +886,7 @@ details p {
   font-size: .95rem;
   margin-bottom: .5rem;
 }
-.ev-place a {
-  font-weight: 700;
-  margin-left: .25rem;
-}
+
 .expect {
   margin-bottom: .75rem;
 }
@@ -975,11 +960,6 @@ details p {
   }
   #stories.grid {
     grid-template-columns: repeat(2,1fr);
-  }
-  .steps {
-    grid-template-columns: repeat(3,1fr);
-    list-style-position: inside;
-    padding: 0;
   }
 }
 @media (prefers-reduced-motion: reduce) {
