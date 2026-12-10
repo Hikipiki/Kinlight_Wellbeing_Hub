@@ -61,4 +61,4 @@ js/main.js       menu, filters, booking wizard, form validation, show more
 
 - All content, names, phone numbers and stories are sample data. No data is sent anywhere.
 - No libraries or frameworks are used. Plain HTML5, CSS3 and JavaScript.
-- The site uses a soft pink theme: dark ink text on a blush background, and raspberry pink buttons. Colour contrast for all text is at least 5.86:1 (WCAG AA needs 4.5:1). Touch targets are at least 44–48px.
+- The site uses a soft pink theme: dark ink text on a blush background, and raspberry pink buttons. Colour contrast for all active text is at least 5.86:1 (WCAG AA needs 4.5:1). Touch targets are at least 44–48px.
